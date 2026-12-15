@@ -1,0 +1,273 @@
+<Doctype html>
+  <html>
+    <style>
+      div {
+        animation-name: pulse;
+        animation-duration: 40s;
+        position: relative;
+      }
+      h2 {
+        color: rgb(244, 34, 34);
+        text-align: justify;
+        font-size: 16px;
+        font-weight: 100;
+      }
+      #Linkinfo {
+        background-color: rgb(244, 92, 92);
+        color: rgb(249, 246, 246);
+      }
+      p {
+        color: rgb(1, 1, 8);
+        text-align: justify;
+        font-size: 16px;
+      }
+      body {
+        background-color: rgb(246, 72, 72);
+        font-weight: 1000;
+        line-height: 1.9;
+        text-decoration: dotted;
+        padding-left: 1rem;
+        padding-right: 2rem;
+      }
+      button {
+        color: rgb(254, 11, 11);
+        font-size: 15px;
+        font-family: "Times New Roman";
+        font-weight: 1000;
+        border-color: rgb(116, 111, 111);
+      }
+      @keyframes pulse {
+        0% {
+          background-color: rgb(255, 255, 255);
+          left: 0;
+          right: 0;
+        }
+        25% {
+          background-color: rgb(250, 7, 197);
+          left: 0;
+          right: 0;
+        }
+        50% {
+          background-color: rgb(251, 251, 12);
+          left: 0;
+          right: 0;
+        }
+        75% {
+          background-color: rgb(12, 208, 222);
+          left: 0;
+          right: 0;
+        }
+      }
+      ul {
+        color: rgb(242, 7, 230);
+        font-size: 16px;
+        font-weight: 1000;
+      }
+      @media (min-width:480px) {
+        body{
+          background-color:rgb(255, 36, 80);
+        }
+      }
+      .logo {
+        right: 10px;
+        left: 0px;
+        position: relative;
+      }
+      div.navbar {
+        word-spacing: 83px;
+        background-color: white;
+        color: red;
+      }
+      a {
+        color: red;
+        display: justify;
+      }
+      .a {
+        color: blue;
+      }
+      #About {
+        background-color: white;
+      }
+      .PB {
+        background-color: white;
+      }
+      .FAQ {
+        background-color: white;
+        color: black;
+      }
+      .Credentials {
+        background-color: white;
+      }
+      .TAC {
+        background-color: white;
+      }
+      .Us {
+        background-color: white;
+      }
+      .button-CUS {
+        color: crimson;
+      }
+      label {
+        color: black;
+        font-size: 16px;
+        font-weight: 1000;
+      }
+    </style>
+    <head>
+      <title>Hospital Management System</title>
+    </head>
+    <body>
+      <br /><br />
+      <div class="logo">
+        <img src="./LOGO.png" alt="Pulse Beat Logo" />
+      </div>
+      <br /><br />
+      <div class="navbar">
+        <a href="Login.html" id="Home">Home</a> |
+        <a href="Product.html" id="Product">Product</a> |
+        <a href="About.html" id="About">About</a> |
+        <a href="Login.html" id="Login">Login</a> |
+        <a href="SignUp.html" id="SignUp">SignUp</a> |
+        <a href="Feedback">Feedback</a> |
+        <a href class="button-CUS"
+          ><button type="submit" class="Contact Us">Contact Us</button></a
+        >
+      </div>
+      <br />
+      <div id="About">
+        <h2><b>About US</b></h2>
+        <p>
+          Pulse Beat is a modern healthcare platform focused on making
+          healthcare simple and accessible. Our mission is to connect patients,
+          doctors, and families through innovative technology. We believe that
+          quality healthcare should be convenient and available to everyone. Our
+          platform helps users explore medical services and connect with
+          healthcare professionals. We make appointment booking easier through a
+          simple and user-friendly interface. We focus on providing a smooth,
+          reliable, and patient-friendly digital experience. We believe every
+          patient deserves respect, attention, and compassionate care. Our goal
+          is to reduce the difficulties involved in accessing healthcare
+          services. By combining technology with care, we aim to build stronger
+          healthcare connections. At Pulse Beat, we put patients and their
+          families at the heart of everything we do. One Bond. One Family.
+          Endless Care.
+        </p>
+      </div>
+      <br />
+      <div class="PB">
+        <h2><b>Why Pulse Beat ?</b></h2>
+        <p>
+          Pulse Beat is more than just a healthcare platform; it is a bridge
+          that connects patients, doctors, and families through better
+          healthcare experiences. We believe that quality healthcare should be
+          simple, accessible, and convenient for everyone. Our platform is
+          designed to reduce the difficulties people face when searching for
+          medical services and managing their healthcare needs. With Pulse Beat,
+          patients can easily explore available healthcare services, connect
+          with doctors, and book appointments through a smooth and user-friendly
+          interface. We understand that every patient's healthcare journey is
+          different, and every individual deserves attention, respect, and
+          compassionate care. That is why we focus on creating a platform that
+          puts patients and their families first. From discovering the right
+          medical professionals to accessing important healthcare information,
+          we aim to make every interaction easier and more meaningful. Our goal
+          is to reduce unnecessary complexity and help users save valuable time
+          through a convenient digital experience. Technology plays an important
+          role in transforming modern healthcare. Pulse Beat combines innovative
+          digital solutions with a patient-focused approach to make healthcare
+          management more organized and efficient. We aim to provide a connected
+          experience where users can access essential services, manage
+          appointments, and stay informed about their healthcare journey in one
+          place. Our simple design ensures that people can navigate the platform
+          comfortably, regardless of their technical experience. At Pulse Beat,
+          we believe that healthcare is not only about treating illnesses but
+          also about building trust, spreading awareness, and supporting
+          families. We are committed to creating a welcoming digital environment
+          where patients feel confident and connected. By bringing convenience,
+          technology, and compassionate care together, we strive to make
+          healthcare a more positive experience for everyone.
+        </p>
+      </div>
+      <br />
+      <div class="FAQ">
+        <h2><b>FAQ(Frequently Asked Questions)</b></h2>
+        <br />
+        <label for="Question">Question</label><br />
+        <input type="text" id="Question" name="Question" /><br /><br />
+        <a href="Sub"><button type="submit">Submit</button></a><br /><br />
+        <label for="Response" class="label">Response</label><br />
+        <textarea id="Response" name="Response"></textarea><br />
+      </div>
+      <br /><br />
+      <div class="Credentials">
+        <h2><b>Credentials</b></h2>
+        <br />
+        <img src="./LOCK.png" alt="LOCK" height="100" width="90" /><br />
+        <label for="Username">Username</label>
+        <input type="text" id="Username" name="Username" /><br /><br />
+        <label for="Password">Password</label>
+        <input type="text" id="Password" name="Password" /><br /><br />
+        <a href="FPWD"
+          ><button type="submit">Submit</button
+          ><button type="button">Forget Password</button></a
+        >
+      </div>
+      <br /><br />
+      <div class="TAC">
+        <h2><b>Terms and Conditions</b></h2>
+        <p>
+          Welcome to Pulse Beat, your trusted digital healthcare platform. By
+          accessing our website, you agree to follow our terms and conditions.
+          Users must provide accurate and updated information during
+          registration. Each user is responsible for maintaining account
+          security. Login credentials should not be shared with unauthorized
+          individuals. Users must provide correct details while booking
+          appointments. Appointment cancellations and rescheduling follow
+          hospital policies. Users should arrive on time for their scheduled
+          appointments. All healthcare services are subject to availability.
+          Medical information provided on the platform is for general guidance.
+          It does not replace professional medical advice or diagnosis. Users
+          should consult qualified healthcare professionals for medical
+          concerns. In emergencies, users should contact local emergency
+          services immediately. Unauthorized access or misuse of the platform is
+          prohibited. Users must respect the rights of other platform users.
+          Personal information will be handled according to our Privacy Policy.
+          Pulse Beat aims to maintain a secure and user-friendly experience.
+          Some features may be temporarily unavailable due to maintenance. We
+          reserve the right to modify or update our services. Changes to these
+          terms may be made whenever necessary. By continuing to use Pulse Beat,
+          you accept these terms and conditions.
+        </p>
+        <p>Do You Agree?</p>
+        <a href="YES or NO"
+          ><button type="submit">Accept</button
+          ><button type="button">Decline</button></a
+        >
+        <br />
+      </div>
+      <br />
+      <div class="Us">
+        <h2><b>Contact Us</b></h2>
+        <ul>
+          <li>
+            Address: Pulse Beat Healthcare Pvt. Ltd.No. 25, MG Road,
+            Indiranagar,Bengaluru, Karnataka – 560038, India.
+          </li>
+          <li>HeadQuaters : Bengaluru, Karnataka</li>
+          <li>
+            More information:
+            <a href="https://www.pulse_beat.com" target="_blank" id="Linkinfo"
+              >www.pulse_beat.com</a
+            >
+          </li>
+          <li>Phone: +91 888888888, +91 999999999</li>
+          <li>
+            <a href="mailto:pulse_Beat@gmail.com" target="_blank"
+              >pulse_Beat@gmail.com</a
+            >
+          </li>
+        </ul>
+      </div>
+    </body>
+  </html>
+</Doctype>
